@@ -41,7 +41,6 @@ jobs:
           # These secrets will need to be configured for the repository:
         with:
           gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}
-          passphrase: ${{ secrets.PASSPHRASE }}
 
       - name: Run GoReleaser
         uses: goreleaser/goreleaser-action@v6.4.0
